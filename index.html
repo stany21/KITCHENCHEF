@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chef</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Single:wght@100..900&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oleo+Script+Swash+Caps:wght@400;700&family=Oleo+Script:wght@400;700&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Single:wght@100..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oleo+Script+Swash+Caps:wght@400;700&family=Oleo+Script:wght@400;700&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="top-nav">
+        <div class="top-nav-item">
+         <i class="fa-solid fa-location-dot"></i>
+         <span class="awsome-item">66 Epping Avenue  Cape Town</span>
+        </div>
+       <div class="top-nav-item">
+         <i class="fa-solid fa-phone-volume"></i>
+         <span class="awsome-item">+27789836584</span>
+       </div>
+        <div class="top-nav-item">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-whatsapp"></i>
+        </div>
+    </div>
+     <nav class="navbar">
+        <div class="nav-item logo">
+            <a href="#"><img src="images/logo.png" style="width:210px;"></a>
+        </div>
+          <div class="nav-item ">
+            <ul class="item-menu">
+                <li><a href="#">HOME</a></li>
+                 <li><a href="#">ABOUT</a></li>
+                  <li><a href="#">SERVICES</a></li>
+                   <li><a href="#">CONTACT</a></li>
+                     
+
+            </ul>
+             <div class="btn-li" id="mybtn" style="color:whitesmoke" onclick="Open()" >Reservation</div>
+             <div class="modal" id="Mymodal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <form>
+                        <div class="container-form">
+
+                          <div class="container-form-item">
+                            <div class="container-form-item-child">
+                                <label for="fullname">FullNames</label>
+                                <input type="text" id="fullname" >
+                            </div>
+                            <div class="container-form-item-child">
+                                <label for="cellphone">Cellphone:</label>
+                                <input type="text" id="cellphone" >
+                            </div>
+                            <div class="container-form-item-child">
+                                <label for="datetime">Date and Time</label>
+                                <input type="date" id="datetime" >
+                            </div>
+                          </div>
+                          <div class="container-form-item">
+                            <div class="container-form-item-child">
+                                <label for="email">Email Address</label>
+                                <input type="text" id="email" >
+                            </div>
+                            <div class="container-form-item-child">
+                                <label for="number_ofpeople">Number of Customers</label>
+                                <input type="number" id="number_ofpeople" >
+                            </div>
+                            <div class="container-form-item-child">
+                                <label for="time">Time</label>
+                                <input type="time" id="time" >
+                            </div>
+                          </div>
+                          <div class="container-form-item" id="container-form-item">
+                            <label for="comment">Your Special Request</label>
+                            <textarea cols="30" rows="15"></textarea>
+                          </div>
+                          <div class="btn-li" style="width:250px;"> SEND YOUR REQUEST</div>
+                          
+
+
+
+                        </div>
+                        
+                         
+                    </form>
+                </div>
+
+
+             </div>
+          </div>
+
+
+    </nav>
+    <div class="div-banner">
+        
+        <video muted autoplay loop>
+            <source src="images/miv.mp4"></source>
+        </video>
+
+    
+        <div class="heading-banner">
+                     <img src="images/logo.png" style="width:210px; background-color:whitesmoke;border-radius:50%;">
+            <h1 class="div-banner-heading">enjoy<br> your delicious meal</h1>
+        <p class="div-banner-heading-para"> 
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. <br>Aut harum amet dignissimos, perspiciatis nemo error?
+        </p>
+              <div class="btn-li">ORDER NOW </div>
+        </div>
+
+    </div>
+    <div class="section1">
+        <div class="section1-item section1-item1" id="">
+            <h1 class="section1-heading">Visit <br>Our<br> Restaurant Space</h1>
+            <p class="section1-description">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo provident, illum nostrum quam, eius esse, culpa incidunt adipisci facere suscipit nulla laudantium fuga optio aliquid. Nemo magnam vel quam iste tempora id iure modi neque quibusdam, ipsum cupiditate quod eaque?
+            </p>
+            <h2  class="section1-heading">Follow Us on Social Medias</h2>
+            <div class="section1-social">
+                <i class="fa-brands fa-facebook"></i>
+                 <i class="fa-brands fa-instagram"></i>
+                  <i class="fa-brands fa-youtube"></i>
+                   <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="div-btn1">Visit Us</div>
+        </div>
+         <div class="section1-item" id="section1-item">
+            <div class="section1-item-child section1-item-child1">
+                <img src="images/iklo.jpg" alt="description"  class="img-section1">
+            </div>
+             <div class="section1-item-child section1-item-child2">
+                <img src="images/iklo1.jpg" alt="description" class="img-section1" >
+             </div>
+         </div>
+
+    </div>
+    <div class="container">
+        <div class="container-item" id="container-item">
+            <h1 class="heading">Special Menu</h1>
+        </div>
+       
+        <div class="container-item">
+            <img src="images/dinner/diner_1.jpg" alt="description"class="img-container-item">
+        </div>
+        <div class="container-item">
+            <img src="images/dinner/dinner_2.jpg" alt="description"class="img-container-item">
+        </div>
+        <div class="container-item">
+            <img src="images/dinner/hello.jpg" alt="description"class="img-container-item">
+        </div>
+        <div class="container-item   description" >
+            <div class="description-child">
+                <span class="title">
+                  Morning Fresh
+                </span>
+                 <span  class=" title price ">
+                   R120
+                </span>
+            </div>
+            <div class="description-child">
+                4.3/5<i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                
+                <span class="review">100 Reviews</span>
+            </div>
+            
+        </div>
+        <div class="container-item  description">
+             <div class="description-child">
+                <span class="title">
+                   Premuim Steak
+                </span>
+                 <span  class=" title price ">
+                   R120
+                </span>
+             </div>
+            <div class="description-child">
+
+                4.2/5<i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <span class="review">100 Reviews</span>
+            </div>
+            
+        </div>
+        <div class="container-item  description">
+             <div class="description-child">
+                <span class="title">
+                  SeaFood Set
+                </span>
+                 <span  class=" title price ">
+                   R100
+                </span>
+             </div>
+            <div class="description-child">
+               4.2/5 <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <span class="review">100 Reviews</span>
+            </div>
+            
+        </div>
+        <div class="container-item">
+            <img src="images/dinner/break1.jpg" alt="description"class="img-container-item">
+        </div>
+        <div class="container-item">
+            <img src="images/dinner/break2.jpg" alt="description"class="img-container-item">
+        </div>
+        <div class="container-item">
+            <img src="images/dinner/break3.jpg" alt="description"class="img-container-item">
+        </div>
+        <div class="container-item description">
+
+             <div class="description-child">
+                <span class="title">
+                    Baked Creamy
+                </span>
+                 <span  class=" title price ">
+                   R80
+                </span>
+             </div>
+            <div class="description-child">
+                3.4/5<i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <span class="review">100 Reviews</span>
+            </div>
+           
+        </div>
+        <div class="container-item description">
+             <div class="description-child">
+                <span class="title">
+                   Burger Set
+                </span>
+                 <span  class=" title price ">
+                   R200
+                </span>
+             </div>
+            <div class="description-child">
+                4.1/5<i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <span class="review">100 Reviews</span>
+            </div>
+            
+        </div>
+        <div class="container-item description">
+             <div class="description-child">
+                <span class="title">
+                   Fresh start
+                </span>
+                 <span  class=" title price ">
+                   R67
+                </span>
+             </div>
+            <div class="description-child">
+               4.1/5 <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <span class="review">100 Reviews</span>
+            </div>
+            
+        </div>
+    </div>
+    <div class="section2">
+
+    </div>
+    <div class="section4" >
+    <div class="section4-item" id="main-section4" >
+        <h1 class="section4-item-heading">NEWS AND EVENTS</h1>
+
+    </div>
+    <div class="section4-item" >
+        <div class="section4-item-children">
+            <img src="images/news/news1.jpg" alt="not loading"  class="images-news">
+            <div class="position-item">
+                <div class="div-btn-featured">Featured</div>
+                <h2 class="heading-featured">Healthier Life and Happy Living Tips.</h2>
+             </div> 
+        </div>
+        <div class="section4-item-children">
+           <img src="images/news/news2.jpg" alt="not loading" class="images-news"> 
+           <div class="position-item">
+                <div class="div-btn-featured">Featured</div>
+                <h2 class="heading-featured">How to make A Healthier Meal</h2>
+             </div>   
+        </div>
+    </div>
+     <div class="section4-item" id="section4-item" >
+        <div class="section4-item-children1">
+             <img src="images/news/news4.jpg" alt="not loading" class="images-news"> 
+             
+        </div>
+        <div class="section4-item-children1">
+             <img src="images/news/news3.jpg" alt="not loading" class="images-news">  
+        </div>
+        <div class="section4-item-children1" id="section4-item-children2">
+             <img src="images/news/news5.jpg" alt="not loading" class="images-news">  
+        </div>
+        <div class="section4-item-children1" id="section4-item-children1">
+            <div class="section4-item-children-item">
+                <div class="social">
+                    <span class="section4-item-children-item-span">Promotion</span>
+                <span class="section4-item-children-item-span1">8 April 2026</span>
+                </div>
+                <h2 class="description-heading-section4">is Coconut good For You?</h2>
+            </div>
+             <div class="section4-item-children-item">
+                
+                 <div class="social">
+                    <span class="section4-item-children-item-span2">News</span>
+                <span class="section4-item-children-item-span1"></span>
+                </div>
+                <h2 class="description-heading-section4">Salomon Stick Noodles?</h2>
+             </div>
+              <div class="section4-item-children-item">
+                <div class="social">
+                    <span class="section4-item-children-item-span">Marketing</span>
+                <span class="section4-item-children-item-span1">30 April 2026</span>
+                </div>
+                 <h2 class="description-heading-section4">Making Healthier Salad</h2>
+              </div>
+        </div>
+         
+     </div>
+     </div>
+<div class="footer">
+    <div class="footer-item">
+        <h1 class="main-logo"><img src="images/logo.png" alt="not loading" style="width:230px;background-color:whitesmoke; padding:5px;border-radius:50%;"></h1>
+        <h2 class="main-footer-location">Location</h2>
+       <ul class="footer-ul1">
+        <li> 66, Voortrekker Road,</li>
+        <li> Cape Town</li>
+       </ul>
+         <div class="btn-div-footer">Directions</div>
+    </div>
+      <div class="footer-item">
+        <h2 class="main-footer-location">Opening Hours</h2>
+        <ul class="footer-ul2">
+            <li>Monday-Friday</li>
+            <li>10:00 AM-8:00 PM</li>
+            <li>Cell:+27817946582</li>
+        </ul>
+      </div>
+        <div class="footer-item">
+            <h2 class="main-footer-location">Socials</h2>
+             <div class="social-media">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands  fa-youtube"></i>
+             </div>
+             <ul class="footer-ul3">
+                <li>&copy;2026 Mado All Right Reserved</li>
+                <li>Design:Mdesign</li>
+             </ul>
+        </div>
+   
+    
+</body>
+</html>
